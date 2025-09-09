@@ -1,0 +1,14 @@
+pydantic
+fastapi
+uvicorn
+langchain
+openai
+pypdf
+python-docx
+pdfminer.six
+pandas
+uvicorn
+python-dotenv
+langchain-openai
+langchain-community
+langchain_chroma
